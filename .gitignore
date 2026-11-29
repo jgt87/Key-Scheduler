@@ -2,7 +2,10 @@
 *.lnk
 
 # Local tooling
-.claude/
+.claude/settings.local.json
+.claude/CLAUDE.md
+.claude/worktrees/
+.claude/*.png
 .agents/
 .impeccable/
 .repowise/
